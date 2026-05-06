@@ -1,0 +1,3 @@
+# ReactComponentTs
+
+this is me trying to get through react with TS and i'm now look what component is how creat it reuse it....
